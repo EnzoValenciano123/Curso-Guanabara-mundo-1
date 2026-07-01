@@ -1,0 +1,11 @@
+print(5+3*2)
+print(5**2)
+print(19//2)
+print(19/2)
+print(67**999)
+print(18%2)
+print(4**3)
+pow(4,3)
+print(81**(1/2))
+
+print('='*20)
